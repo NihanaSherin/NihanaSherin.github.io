@@ -27,6 +27,10 @@ Plain **HTML, CSS and JavaScript**. There is no framework and no build step.
 
 ```
 index.html      page content
+contact.html    contact page
+robots.txt      crawler rules
+sitemap.xml     page list for search engines
+llms.txt        summary for AI assistants
 css/style.css   all styles
 js/main.js      nav, scroll animations, hero card tilt
 ```

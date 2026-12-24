@@ -1,0 +1,8 @@
+# Nihana Sherin
+
+> Nihana Sherin - Python Developer at Cybrosys Technologies, building WhatsApp, email, calendar and meeting integrations for an open-source CRM.
+
+## Pages
+
+- [Nihana Sherin | Python Developer](https://nihanasherin.github.io/): Portfolio covering experience, Horilla CRM integrations, projects, articles and skills.
+- [Contact](https://nihanasherin.github.io/contact.html): Email, LinkedIn, GitHub and DEV.
